@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5207368463555811781
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9206337663069218267}
+  - component: {fileID: 2590724956810699221}
+  m_Layer: 0
+  m_Name: MapCreator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9206337663069218267
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5207368463555811781}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2590724956810699221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5207368463555811781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af2011f4fd3788743985f7bf30d6635f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerPrefab: {fileID: 9173814350705758855, guid: c7b8592d5a81ba3489908695ceb30901, type: 3}
+  alturaInicial: 1
+  tileRiseDuration: 0.6
+  maxRandomDelay: 0.25
+  startDelay: 2
+  tileNormal: {fileID: 7761140359684795549, guid: f8fd0d93878f1644ba84fc95bbf549c7, type: 3}
+  tileTaronja: {fileID: 7761140359684795549, guid: 46b246a4461e3864ebccd0b150892dc2, type: 3}
+  tilePont: {fileID: 83932824496844034, guid: a9531b0a8543793438e385e67167449e, type: 3}
+  greenTileTexture: {fileID: 2800000, guid: df5b8b0f11ad59a43ad338342237ef5c, type: 3}
+  redTileTexture: {fileID: 2800000, guid: ca3aee0d08a70c84096bc20b85de3b25, type: 3}
+  cercleButton: {fileID: 5048500639418495278, guid: 5126ef1cae3f1b0488e7c0e6f44c214b, type: 3}
+  creuButton: {fileID: 1893378433083138295, guid: deca0562fddec8149b41cc4078d1abc9, type: 3}
+  splitButton: {fileID: 1604803384116976355, guid: 9d66c20ce112e3943b90c9603bf0f314, type: 3}

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6975123786096438870
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 472909375836124424}
+  - component: {fileID: 1588500231487067759}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &472909375836124424
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6975123786096438870}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 734.5, y: 359.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1588500231487067759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6975123786096438870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef1aa5ac9755cf54e9e9cb0b9ebd6ede, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  backgroundMusic: {fileID: 8300000, guid: 915cb57613c081841b5caa8a34dacd9a, type: 3}
+  menuMusic: {fileID: 8300000, guid: 3a8a4ae26a1e91f46a1470b3207de49c, type: 3}
+  fallingSound: {fileID: 8300000, guid: 0336e1f1e07ecb3459d08754f64f6f77, type: 3}
+  winSound: {fileID: 8300000, guid: 4e8aa815786f4d04192a14069b6ee788, type: 3}
+  breakTileSound: {fileID: 8300000, guid: 44a790884cb630f41abb2b5bb9a7fc43, type: 3}
+  moveSound: {fileID: 8300000, guid: 623ab80b26961b04ebcfb97d7908c703, type: 3}
+  buttonSound: {fileID: 8300000, guid: a3519e4c839bf214bacfce8bda199e5e, type: 3}
+  splitSound: {fileID: 8300000, guid: f23f618d66529c14c9b72da9663d39df, type: 3}
+  menuOptionSound: {fileID: 8300000, guid: 63d321e430a16814f8bee0c91d93fc56, type: 3}

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 40ea8520360ede74585462c88c10f37b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cubDoble: {instanceID: 0}
+  - cub1: {instanceID: 0}
+  - cub2: {instanceID: 0}
+  - activeMaterial: {fileID: 2100000, guid: 9fa67080bfc23894b9b55acc6c305f88, type: 2}
+  - inactiveMaterial: {fileID: 2100000, guid: 407db54c97fb1b442b8832266699baa8, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
